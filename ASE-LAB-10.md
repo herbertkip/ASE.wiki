@@ -28,6 +28,14 @@ Heroku successful cloning and deployment
 ![](https://github.com/herbertkip/ASE/blob/master/ASE%20LAB%2010/screenshots/heroku%20successful%20clone%20and%20deploy.png)
 
 Heroku dashboard successful cloning and deployment
-![](https://github.com/herbertkip/ASE/blob/master/ASE%20LAB%2010/screenshots/heroku%20dashboard%20successful%20build%20and%20
-deploy.png)
+![](https://github.com/herbertkip/ASE/blob/master/ASE%20LAB%2010/screenshots/heroku%20dashboard%20successful%20build%20and%20deploy.png)
+
+Deployed application login
+
+![](https://github.com/herbertkip/ASE/blob/master/ASE%20LAB%2010/screenshots/Deployed%20app%20login.png)
+
+Deployed application successful login
+![](https://github.com/herbertkip/ASE/blob/master/ASE%20LAB%2010/screenshots/Deployed%20app%20successful%20login.png)
+
+
 
